@@ -1,0 +1,4 @@
+# Aplicação (obrigatório)
+pymongo>=4.6
+# Somente para a migração Oracle -> MongoDB (src/createCollectionsAndData.py)
+oracledb>=2.0.0

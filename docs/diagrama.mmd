@@ -1,0 +1,24 @@
+erDiagram
+    AUTORES ||--o{ LIVROS : "escreve"
+    LIVROS  ||--o{ PEDIDOS : "é pedido em"
+
+    AUTORES {
+        NUMBER id_autor PK "NOT NULL"
+        VARCHAR2 nome "NOT NULL"
+        VARCHAR2 nacionalidade
+    }
+    LIVROS {
+        NUMBER id_livro PK "NOT NULL"
+        VARCHAR2 titulo "NOT NULL"
+        VARCHAR2 genero "NOT NULL"
+        NUMBER preco "NOT NULL, > 0"
+        NUMBER estoque "NOT NULL, >= 0"
+        NUMBER id_autor FK "NOT NULL"
+    }
+    PEDIDOS {
+        NUMBER id_pedido PK "NOT NULL"
+        NUMBER id_livro FK "NOT NULL"
+        VARCHAR2 cliente "NOT NULL"
+        NUMBER quantidade "NOT NULL, > 0"
+        DATE data_pedido "NOT NULL"
+    }

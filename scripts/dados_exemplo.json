@@ -1,0 +1,22 @@
+{
+  "autores": [
+    {"id_autor": 1, "nome": "Machado de Assis", "nacionalidade": "Brasileira"},
+    {"id_autor": 2, "nome": "George Orwell", "nacionalidade": "Britânica"},
+    {"id_autor": 3, "nome": "Clarice Lispector", "nacionalidade": "Brasileira"},
+    {"id_autor": 4, "nome": "Frans Kafka", "nacionalidade": "Austríaco"}
+  ],
+  "livros": [
+    {"id_livro": 1, "titulo": "Dom Casmurro", "genero": "Romance", "preco": 39.90, "estoque": 15, "id_autor": 1},
+    {"id_livro": 2, "titulo": "Memórias Póstumas de Brás Cubas", "genero": "Romance", "preco": 44.90, "estoque": 10, "id_autor": 1},
+    {"id_livro": 3, "titulo": "1984", "genero": "Ficção Científica", "preco": 49.90, "estoque": 20, "id_autor": 2},
+    {"id_livro": 4, "titulo": "A Revolução dos Bichos", "genero": "Fábula", "preco": 29.90, "estoque": 25, "id_autor": 2},
+    {"id_livro": 5, "titulo": "A Hora da Estrela", "genero": "Romance", "preco": 34.90, "estoque": 8, "id_autor": 3},
+    {"id_livro": 6, "titulo": "A Metamorfose", "genero": "Romance", "preco": 50.99, "estoque": 10, "id_autor": 4}
+  ],
+  "pedidos": [
+    {"id_pedido": 1, "id_livro": 1, "cliente": "Ana Souza", "quantidade": 2, "data_pedido": "2026-10-10"},
+    {"id_pedido": 2, "id_livro": 3, "cliente": "Bruno Lima", "quantidade": 1, "data_pedido": "2026-10-12"},
+    {"id_pedido": 3, "id_livro": 4, "cliente": "Carla Dias", "quantidade": 3, "data_pedido": "2026-10-15"},
+    {"id_pedido": 4, "id_livro": 5, "cliente": "Diego Alves", "quantidade": 1, "data_pedido": "2026-10-20"}
+  ]
+}
