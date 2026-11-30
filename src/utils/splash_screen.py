@@ -7,7 +7,7 @@ class SplashScreen:
 
     def __init__(self):
         self.nome_sistema = "SISTEMA DE LIVRARIA"
-        self.componentes = ["Lucas Rafalski Rodrigues", "Otávio Lopes de Souza Rafalski", "Emmanuel Gonçalves de Freitas"]
+        self.componentes = ["Lucas Rafalski Rodrigues", "Otávio Lopes de Souza Rafalski"]
         self.disciplina = "BANCO DE DADOS"
         self.semestre = "2026/2"
         self.professor = "HOWARD ROATTI"
