@@ -9,7 +9,6 @@ para todas as operações. O Oracle só é usado **uma vez**, pelo script de mig
 
 * Lucas Rafalski Rodrigues
 * Otávio Lopes de Souza Rafalski
-* Emmanuel Gonçalves de Freitas
 
 ## Tecnologias
 
