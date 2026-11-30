@@ -5,6 +5,10 @@ Continuação do projeto C2 (Python + Oracle): a aplicação de console agora us
 para todas as operações. O Oracle só é usado **uma vez**, pelo script de migração
 `src/createCollectionsAndData.py`, para trazer os dados da versão anterior.
 
+## Vídeo demonstrativo
+
+link: https://youtu.be/TiiZerDVpFo
+
 ## Integrantes
 
 * Lucas Rafalski Rodrigues
